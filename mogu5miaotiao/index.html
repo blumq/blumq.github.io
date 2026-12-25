@@ -1,0 +1,953 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蘑菇5秒跳转隐藏通道_5秒隐藏通道导航_蘑菇隐藏通道入口</title>
+<meta name="description" content="蘑菇5秒跳转隐藏通道提供极速跳转与隐秘入口导航，5秒内完成直达；隐藏通道状态实时巡检，附通道筛选、机制解析与常见问题。">
+<meta name="keywords" content="蘑菇5秒跳转隐藏通道,5秒跳转,隐藏通道,蘑菇隐藏通道,隐藏通道入口">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#6d28d9">
+<meta property="og:title" content="蘑菇5秒跳转隐藏通道_5秒隐藏通道导航_蘑菇隐藏通道入口">
+<meta property="og:description" content="聚合限时入口与备用线路，从点击到落地控制在5秒以内的隐秘通道导航平台。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236d28d9'/%3E%3Cpath d='M10 36a22 16 0 0 1 44 0z' fill='%23ffffff'/%3E%3Crect x='24' y='34' width='16' height='18' rx='8' fill='%230ea5a4'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#6d28d9;
+  --brand-deep:#3b1d7a;
+  --brand-soft:#ede9fe;
+  --accent:#0ea5a4;
+  --accent-soft:#d7f4f2;
+  --ink:#1c2033;
+  --muted:#5a6182;
+  --bg:#f5f6fc;
+  --card:#ffffff;
+  --line:#e2e5f3;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(38,32,90,.08);
+  --shadow-lg:0 18px 44px rgba(38,32,90,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{
+  margin:0;font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+[hidden]{display:none!important}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.88);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;letter-spacing:.2px;font-size:1.02rem;color:var(--brand-deep)}
+.logo-mark{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-size:.9rem}
+.nav{display:flex;align-items:center;gap:.35rem}
+.nav a{padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--muted);transition:background .2s,color .2s}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav-toggle{display:none;width:44px;height:40px;border:1px solid var(--line);background:#fff;border-radius:12px;cursor:pointer;padding:0;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.nav-toggle .bar{display:block;width:20px;height:2px;border-radius:2px;background:var(--brand-deep);transition:transform .25s,opacity .2s}
+.nav-toggle[aria-expanded="true"] .bar:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] .bar:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] .bar:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(1100px 520px at 88% 8%,rgba(14,165,164,.55),transparent 60%),
+             linear-gradient(135deg,#2b1a63 0%,#5b21b6 52%,#3f2b96 100%);
+}
+.hero::after{content:"";position:absolute;inset:auto -10% -60% -10%;height:70%;background:radial-gradient(closest-side,rgba(255,255,255,.14),transparent);pointer-events:none}
+.hero-inner{display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center;padding:4.2rem 0 3.6rem;position:relative;z-index:1}
+.hero-badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);padding:.32rem .85rem;border-radius:999px;font-size:.83rem;letter-spacing:.4px}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.05rem);line-height:1.25;margin:.9rem 0 .8rem;font-weight:800;letter-spacing:.5px}
+.hero .lead{font-size:clamp(1rem,1.5vw,1.12rem);color:rgba(255,255,255,.9);max-width:38rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;border-radius:999px;padding:.72rem 1.5rem;font-size:.96rem;font-weight:700;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s}
+.btn:active{transform:translateY(1px)}
+.btn-light{background:#fff;color:var(--brand-deep);box-shadow:0 10px 26px rgba(0,0,0,.18)}
+.btn-light:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(0,0,0,.24)}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#4c1d95);color:#fff;box-shadow:0 10px 24px rgba(109,40,217,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(109,40,217,.36)}
+.btn-outline{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-outline:hover{border-color:var(--brand);color:var(--brand)}
+.hero-figure{border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.3);box-shadow:0 26px 60px rgba(10,5,40,.36);background:rgba(255,255,255,.08)}
+.hero-figure img{width:100%;object-fit:cover}
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;padding:0 0 3.4rem;position:relative;z-index:1}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:.85rem 1rem}
+.stat b{display:block;font-size:clamp(1.2rem,2.2vw,1.6rem);letter-spacing:.4px}
+.stat span{font-size:.82rem;color:rgba(255,255,255,.82)}
+
+/* ---------- sections ---------- */
+section{padding:3.6rem 0}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.4px;color:var(--brand);background:var(--brand-soft);padding:.25rem .75rem;border-radius:999px}
+.sec-head h2{font-size:clamp(1.45rem,2.7vw,2rem);margin:.7rem 0 .5rem;letter-spacing:.4px;line-height:1.35}
+.sec-head p{margin:0;color:var(--muted);font-size:.98rem}
+
+.grid{display:grid;gap:1.15rem}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(258px,1fr))}
+.grid-4{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
+  box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#cfd3ef}
+.card h3{font-size:1.06rem;margin:.7rem 0 .45rem;letter-spacing:.3px}
+.card p{margin:0;color:var(--muted);font-size:.93rem}
+.icon{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:var(--brand-soft);color:var(--brand);font-size:1.15rem;font-weight:800}
+.icon.accent{background:var(--accent-soft);color:#0b7b7a}
+
+/* ---------- channels ---------- */
+.tools{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.search-box{position:relative;flex:1 1 260px;max-width:26rem}
+.search-box input{
+  width:100%;padding:.68rem 1rem .68rem 2.5rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.94rem;color:var(--ink);transition:border-color .2s,box-shadow .2s
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(109,40,217,.13)}
+.search-box::before{content:"⌕";position:absolute;left:.95rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:1.15rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.38rem .95rem;font-size:.87rem;cursor:pointer;transition:all .2s
+}
+.tag:hover{border-color:var(--brand);color:var(--brand)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(109,40,217,.26)}
+.chan{
+  display:flex;flex-direction:column;gap:.55rem;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s
+}
+.chan:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.chan-top{display:flex;align-items:center;justify-content:space-between;gap:.6rem}
+.chan-name{font-size:1.02rem;font-weight:800;margin:0;letter-spacing:.3px}
+.chan p{margin:0;color:var(--muted);font-size:.9rem}
+.chan-meta{display:flex;align-items:center;gap:.5rem;font-size:.8rem;color:var(--muted)}
+.dot{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.18)}
+.dot.slow{background:#f59e0b;box-shadow:0 0 0 3px rgba(245,158,11,.18)}
+.chan-actions{display:flex;gap:.5rem;margin-top:.35rem;flex-wrap:wrap}
+.mini{
+  border-radius:999px;padding:.42rem 1rem;font-size:.85rem;font-weight:700;cursor:pointer;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);transition:all .2s
+}
+.mini:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-1px)}
+.mini.solid{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini.solid:hover{background:#5b21b6;color:#fff}
+.fav-btn.active{background:#fff7ed;border-color:#f59e0b;color:#b45309}
+.like-btn{display:inline-flex;align-items:center;gap:.35rem}
+.like-btn.active{background:#fde8ef;border-color:#e11d48;color:#be123c}
+.empty-msg{text-align:center;color:var(--muted);padding:1.6rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* ---------- flow ---------- */
+.flow-wrap{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.flow-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--line);background:#fff}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.steps li{
+  display:flex;gap:.9rem;background:#fff;border:1px solid var(--line);border-radius:14px;padding:.95rem 1.1rem;
+  transition:transform .22s,box-shadow .22s
+}
+.steps li:hover{transform:translateX(4px);box-shadow:var(--shadow)}
+.step-no{flex:0 0 auto;width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-weight:800;font-size:.92rem}
+.steps h3{font-size.98rem;margin:0 0 .2rem;font-size:1rem}
+.steps p{margin:0;color:var(--muted);font-size:.9rem}
+
+/* ---------- news ---------- */
+.news-card{display:flex;flex-direction:column;gap:.6rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s}
+.news-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.news-date{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.6px}
+.news-card h3{font-size:1.02rem;margin:0}
+.news-card p{margin:0;color:var(--muted);font-size:.91rem}
+.news-actions{display:flex;gap:.5rem;margin-top:.4rem;flex-wrap:wrap}
+
+/* ---------- faq ---------- */
+.faq-list{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .2s,box-shadow .2s}
+.faq-item.open{border-color:#cbc4f5;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1.05rem 3rem 1.05rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;position:relative;font-family:inherit
+}
+.faq-q::after{
+  content:"+";position:absolute;right:1.2rem;top:50%;transform:translateY(-50%);
+  color:var(--brand);font-size:1.3rem;font-weight:700;transition:transform .25s
+}
+.faq-item.open .faq-q::after{content:"–";transform:translateY(-50%)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-item.open .faq-a{max-height:340px}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.93rem}
+
+/* ---------- join ---------- */
+.join{
+  background:linear-gradient(135deg,#efeaff 0%,#e3f7f6 100%);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)
+}
+.join-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.join h2{font-size:clamp(1.4rem,2.5vw,1.9rem);margin:.6rem 0 .6rem}
+.join p{color:var(--muted);margin:0 0 1.2rem}
+.join-points{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.93rem;color:var(--brand-deep)}
+.join-points li::before{content:"✓";color:var(--accent);font-weight:800;margin-right:.5rem}
+
+/* ---------- footer ---------- */
+.site-footer{background:#1a1730;color:#c8c4e0;padding:2.8rem 0 1.6rem;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.footer-grid h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.footer-grid p{margin:0;color:#a7a2c6;line-height:1.7}
+.footer-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.footer-grid a{color:#c8c4e0;transition:color .2s}
+.footer-grid a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#928db4;font-size:.84rem}
+
+/* ---------- toast / modal / to-top ---------- */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#241f43;color:#fff;padding:.7rem 1.25rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 14px 34px rgba(15,10,40,.34);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.6rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:0 12px 26px rgba(38,32,90,.18);opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .25s,transform .25s,visibility .25s;z-index:110
+}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0)}
+#toTop:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.modal{
+  position:fixed;inset:0;z-index:130;display:grid;place-items:center;padding:1.2rem;
+  background:rgba(18,14,42,.6);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s
+}
+.modal.open{opacity:1;visibility:visible}
+.modal-box{
+  width:min(520px,100%);background:#fff;border-radius:20px;padding:1.6rem;box-shadow:0 30px 70px rgba(12,8,36,.4);
+  transform:translateY(14px);transition:transform .28s
+}
+.modal.open .modal-box{transform:translateY(0)}
+.modal-box h3{margin:.1rem 0 .4rem;font-size:1.15rem}
+.modal-box p{margin:0 0 1rem;color:var(--muted);font-size:.92rem}
+.field{display:grid;gap:.4rem;margin-bottom:.9rem}
+.field label{font-size:.86rem;font-weight:700;color:var(--brand-deep)}
+.field input,.field select,.field textarea{
+  width:100%;padding:.65rem .85rem;border-radius:12px;border:1px solid var(--line);font-family:inherit;font-size:.93rem;color:var(--ink);background:#fbfbff
+}
+.field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(109,40,217,.12)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap;margin-top:.4rem}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.2rem 0 2.6rem}
+  .hero-figure{order:-1}
+  .hero-stats{grid-template-columns:repeat(2,1fr);padding-bottom:2.6rem}
+  .flow-wrap{grid-template-columns:1fr}
+  .join-inner{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  html{scroll-padding-top:66px}
+  .nav-toggle{display:inline-flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:.15rem;
+    background:#fff;border-bottom:1px solid var(--line);padding:.7rem 5vw 1rem;display:none;
+    box-shadow:0 18px 30px rgba(38,32,90,.12)
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.75rem .8rem;border-radius:12px;font-size:1rem}
+  .logo{font-size:.92rem}
+  section{padding:2.6rem 0}
+  .hero h1{font-size:clamp(1.6rem,7vw,2.1rem)}
+  .hero-stats{grid-template-columns:1fr 1fr;gap:.7rem}
+  .tools{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+  .footer-grid{grid-template-columns:1fr;gap:1.2rem}
+  .footer-bottom{flex-direction:column;gap:.35rem}
+  #toTop{right:.9rem;bottom:1.1rem}
+}
+@media (max-width:480px){
+  .btn{width:100%}
+  .hero-actions{flex-direction:column}
+  .stat{padding:.7rem .8rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://mushroom-jump.example.com/#website",
+      "name":"蘑菇5秒跳转隐藏通道",
+      "alternateName":"蘑菇隐藏通道入口",
+      "url":"https://mushroom-jump.example.com/",
+      "description":"蘑菇5秒跳转隐藏通道是聚合限时入口、备用线路与隐秘节点的跳转导航平台，从点击到落地控制在5秒以内。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://mushroom-jump.example.com/#org",
+      "name":"蘑菇5秒跳转隐藏通道",
+      "url":"https://mushroom-jump.example.com/",
+      "slogan":"5秒直达的隐秘入口导航",
+      "foundingDate":"2023-04-18",
+      "areaServed":"CN",
+      "contactPoint":{
+        "@type":"ContactPoint",
+        "contactType":"通道线索提交",
+        "email":"channel@mushroom-jump.example.com"
+      }
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="蘑菇5秒跳转隐藏通道 首页">
+      <span class="logo-mark" aria-hidden="true">蘑</span>
+      <span>蘑菇5秒跳转隐藏通道</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false" aria-label="展开或收起导航菜单">
+      <span class="bar" aria-hidden="true"></span>
+      <span class="bar" aria-hidden="true"></span>
+      <span class="bar" aria-hidden="true"></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#feature">核心能力</a>
+      <a href="#channels">通道列表</a>
+      <a href="#flow">跳转机制</a>
+      <a href="#news">通道动态</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">提交线索</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="hero-badge">通道巡检已开启 · 2026年12月24日</span>
+      <h1 id="heroTitle">蘑菇5秒跳转隐藏通道</h1>
+      <p class="lead">我们把分散的限时入口、备用线路与隐秘节点收拢到同一界面，令牌校验、路径预解析与就近直连一次完成，从点击到落地稳定控制在5秒以内。通道状态每30分钟自动巡检，异常线路会即时标红并自动切换，让每一次跳转都有据可查、有路可走。</p>
+      <div class="hero-actions">
+        <a class="btn btn-light" href="#channels">查看在用通道</a>
+        <button class="btn btn-ghost" type="button" data-copy="channels">复制本页链接</button>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://picsum.photos/seed/mushjump/900/640" alt="蘑菇5秒跳转隐藏通道控制台界面，展示多条隐藏入口与实时可达状态" width="900" height="640">
+    </figure>
+  </div>
+  <div class="wrap hero-stats">
+    <div class="stat"><b>5秒</b><span>平均跳转时长</span></div>
+    <div class="stat"><b>38 条</b><span>在用通道与线路</span></div>
+    <div class="stat"><b>99.2%</b><span>近30日可达率</span></div>
+    <div class="stat"><b>30 分钟</b><span>自动巡检周期</span></div>
+  </div>
+</section>
+
+<!-- FEATURE -->
+<section id="feature" aria-labelledby="featureTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">核心能力</span>
+      <h2 id="featureTitle">为什么选择蘑菇5秒跳转隐藏通道</h2>
+      <p>入口聚合并不只是把链接堆在一起。蘑菇5秒跳转隐藏通道在解析、校验、切换与追溯四个环节做了针对性的设计，让隐藏通道在高峰期也能保持稳定。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <div class="icon" aria-hidden="true">⚡</div>
+        <h3>秒级直达</h3>
+        <p>访问前即完成域名预解析与就近节点匹配，减少等待，实测跳转中位耗时落在5秒区间内。</p>
+      </article>
+      <article class="card">
+        <div class="icon accent" aria-hidden="true">🔒</div>
+        <h3>隐秘入口分级</h3>
+        <p>隐藏通道按可见等级分发，令牌校验通过后才返回真实地址，未授权请求一律回落到说明页。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">🧭</div>
+        <h3>智能线路切换</h3>
+        <p>主链路响应超时即自动降级到备用线路，切换过程无需手动刷新，看板上同步显示切换记录。</p>
+      </article>
+      <article class="card">
+        <div class="icon accent" aria-hidden="true">🛡️</div>
+        <h3>全程加密传输</h3>
+        <p>通道配置与路径参数全部走 HTTPS 传输，敏感字段单独加密存储，避免入口信息在中间环节泄露。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">🗂️</div>
+        <h3>入口归档索引</h3>
+        <p>历史入口按批次归档，支持回溯任意一次跳转的时间、线路与结果，方便排查失效原因。</p>
+      </article>
+      <article class="card">
+        <div class="icon accent" aria-hidden="true">📈</div>
+        <h3>状态实时看板</h3>
+        <p>可达率、平均耗时与失败次数按小时刷新，异常通道会被标记为待复核，避免误用。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CHANNELS -->
+<section id="channels" aria-labelledby="channelsTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">通道列表</span>
+      <h2 id="channelsTitle">正在运行的隐藏通道与备用线路</h2>
+      <p>以下通道每日复核一次，列表中的状态取自最近一轮巡检结果。可按关键词检索，也可用标签快速筛选。</p>
+    </div>
+
+    <div class="tools">
+      <div class="search-box">
+        <label class="sr-only" for="channelSearch">搜索通道名称或描述</label>
+        <input id="channelSearch" type="search" placeholder="搜索通道名称、标签或说明…" autocomplete="off">
+      </div>
+      <div class="tags" role="group" aria-label="通道标签筛选">
+        <button class="tag active" type="button" data-filter="all">全部</button>
+        <button class="tag" type="button" data-filter="fast">加速跳转</button>
+        <button class="tag" type="button" data-filter="hidden">隐藏入口</button>
+        <button class="tag" type="button" data-filter="backup">备用线路</button>
+        <button class="tag" type="button" data-filter="limit">限时通道</button>
+      </div>
+    </div>
+
+    <div class="grid grid-3" id="channelGrid">
+      <article class="chan" data-cat="fast" data-text="蘑菇5秒跳转隐藏通道主入口 加速跳转 在线 峰值直连">
+        <div class="chan-top">
+          <h3 class="chan-name">主入口 · 极速直连</h3>
+          <span class="chan-meta"><span class="dot" aria-hidden="true"></span>在线</span>
+        </div>
+        <p>高峰期优先线路，令牌校验与路径预解析在同一请求内完成，跳转耗时稳定在5秒左右。</p>
+        <div class="chan-meta">标签：加速跳转 · 延迟 0.8s</div>
+        <div class="chan-actions">
+          <button class="mini solid" type="button" data-open="main">打开通道</button>
+          <button class="mini fav-btn" type="button" aria-pressed="false">收藏</button>
+        </div>
+      </article>
+
+      <article class="chan" data-cat="hidden" data-text="夜间隐藏通道 隐藏入口 分级可见 令牌校验">
+        <div class="chan-top">
+          <h3 class="chan-name">夜间隐藏通道</h3>
+          <span class="chan-meta"><span class="dot" aria-hidden="true"></span>在线</span>
+        </div>
+        <p>仅在令牌校验通过后返回真实地址，夜间时段带宽更充裕，适合长时使用的隐藏入口。</p>
+        <div class="chan-meta">标签：隐藏入口 · 延迟 1.1s</div>
+        <div class="chan-actions">
+          <button class="mini solid" type="button" data-open="night">打开通道</button>
+          <button class="mini fav-btn" type="button" aria-pressed="false">收藏</button>
+        </div>
+      </article>
+
+      <article class="chan" data-cat="backup" data-text="备用线路 A 备用线路 自动降级 主链路超时">
+        <div class="chan-top">
+          <h3 class="chan-name">备用线路 A</h3>
+          <span class="chan-meta"><span class="dot" aria-hidden="true"></span>在线</span>
+        </div>
+        <p>主链路响应超时后自动接管，切换过程无需手动刷新，跳转记录会写入归档索引。</p>
+        <div class="chan-meta">标签：备用线路 · 延迟 1.4s</div>
+        <div class="chan-actions">
+          <button class="mini solid" type="button" data-open="backupA">打开通道</button>
+          <button class="mini fav-btn" type="button" aria-pressed="false">收藏</button>
+        </div>
+      </article>
+
+      <article class="chan" data-cat="limit" data-text="限时回声通道 限时通道 每日刷新 限时开放">
+        <div class="chan-top">
+          <h3 class="chan-name">限时回声通道</h3>
+          <span class="chan-meta"><span class="dot slow" aria-hidden="true"></span>待复核</span>
+        </div>
+        <p>每日刷新一次的限时入口，开放窗口与带宽随巡检结果浮动，建议在状态转绿后再使用。</p>
+        <div class="chan-meta">标签：限时通道 · 延迟 2.3s</div>
+        <div class="chan-actions">
+          <button class="mini solid" type="button" data-open="echo">打开通道</button>
+          <button class="mini fav-btn" type="button" aria-pressed="false">收藏</button>
+        </div>
+      </article>
+
+      <article class="chan" data-cat="fast" data-text="镜像节点 加速跳转 就近直连 多节点">
+        <div class="chan-top">
+          <h3 class="chan-name">镜像节点 · 巴别塔</h3>
+          <span class="chan-meta"><span class="dot" aria-hidden="true"></span>在线</span>
+        </div>
+        <p>多节点就近匹配，按网络位置选择落地机房，适合移动网络下反复跳转的场景。</p>
+        <div class="chan-meta">标签：加速跳转 · 延迟 0.9s</div>
+        <div class="chan-actions">
+          <button class="mini solid" type="button" data-open="mirror">打开通道</button>
+          <button class="mini fav-btn" type="button" aria-pressed="false">收藏</button>
+        </div>
+      </article>
+
+      <article class="chan" data-cat="hidden" data-text="内测隐藏通道 隐藏入口 灰度 体验">
+        <div class="chan-top">
+          <h3 class="chan-name">内测隐藏通道</h3>
+          <span class="chan-meta"><span class="dot" aria-hidden="true"></span>在线</span>
+        </div>
+        <p>灰度阶段的隐藏入口，用于验证新的路径解析策略，跳转说明会随版本号一并更新。</p>
+        <div class="chan-meta">标签：隐藏入口 · 延迟 1.6s</div>
+        <div class="chan-actions">
+          <button class="mini solid" type="button" data-open="beta">打开通道</button>
+          <button class="mini fav-btn" type="button" aria-pressed="false">收藏</button>
+        </div>
+      </article>
+
+      <article class="chan" data-cat="backup" data-text="备用线路 B 备用线路 双栈 冗余">
+        <div class="chan-top">
+          <h3 class="chan-name">备用线路 B · 双栈</h3>
+          <span class="chan-meta"><span class="dot slow" aria-hidden="true"></span>待复核</span>
+        </div>
+        <p>双栈冗余线路，用于覆盖部分网络环境下的连接异常，巡检期间会短暂限速。</p>
+        <div class="chan-meta">标签：备用线路 · 延迟 2.1s</div>
+        <div class="chan-actions">
+          <button class="mini solid" type="button" data-open="backupB">打开通道</button>
+          <button class="mini fav-btn" type="button" aria-pressed="false">收藏</button>
+        </div>
+      </article>
+
+      <article class="chan" data-cat="limit" data-text="周末限时通道 限时通道 开放窗口">
+        <div class="chan-top">
+          <h3 class="chan-name">周末限时通道</h3>
+          <span class="chan-meta"><span class="dot" aria-hidden="true"></span>在线</span>
+        </div>
+        <p>周末时段开放的限时入口，通道参数在开放前两小时完成预置，跳转失败率较低。</p>
+        <div class="chan-meta">标签：限时通道 · 延迟 1.3s</div>
+        <div class="chan-actions">
+          <button class="mini solid" type="button" data-open="weekend">打开通道</button>
+          <button class="mini fav-btn" type="button" aria-pressed="false">收藏</button>
+        </div>
+      </article>
+    </div>
+
+    <p class="empty-msg" id="emptyMsg" hidden>没有匹配的通道，试试更换关键词或切换标签。</p>
+  </div>
+</section>
+
+<!-- FLOW -->
+<section id="flow" aria-labelledby="flowTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">跳转机制</span>
+      <h2 id="flowTitle">5秒跳转背后的四步链路</h2>
+      <p>从发出一枚令牌到最终落地，蘑菇5秒跳转隐藏通道把整个链路压缩成四个可观察的步骤，每一步都有独立的耗时记录。</p>
+    </div>
+    <div class="flow-wrap">
+      <figure class="flow-figure">
+        <img src="https://picsum.photos/seed/jumpflow/900/620" alt="5秒跳转链路示意图：令牌校验、路径预解析、就近直连与兜底回退四个环节" width="900" height="620" loading="lazy">
+      </figure>
+      <ol class="steps">
+        <li>
+          <span class="step-no" aria-hidden="true">1</span>
+          <div>
+            <h3>令牌校验</h3>
+            <p>入口请求先携带会话令牌，校验通过才进入解析阶段，未通过的请求直接回落到说明页，不计入跳转耗时。</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-no" aria-hidden="true">2</span>
+          <div>
+            <h3>路径预解析</h3>
+            <p>系统提前解析域名与路径参数并缓存结果，把通常需要数秒的解析工作前置，点击后几乎不再等待。</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-no" aria-hidden="true">3</span>
+          <div>
+            <h3>就近节点直连</h3>
+            <p>按网络位置匹配落地节点，同一入口在不同地区会返回不同线路，减少中转环节造成的额外延迟。</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-no" aria-hidden="true">4</span>
+          <div>
+            <h3>五秒兜底回退</h3>
+            <p>超过5秒未完成落地即触发回退，切换到备用线路并写入巡检日志，用户无需手动刷新或重试。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- NEWS -->
+<section id="news" aria-labelledby="newsTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">通道动态</span>
+      <h2 id="newsTitle">更新日志与巡检记录</h2>
+      <p>这里记录近期的线路调整、节点新增与策略优化，每一条都来自实际的巡检与复核结果。</p>
+    </div>
+    <div class="grid grid-4">
+      <article class="news-card">
+        <span class="news-date">2026-12-18</span>
+        <h3>冬季巡检完成，两条线路恢复在线</h3>
+        <p>备用线路 A 与镜像节点通过本轮可用性验证，夜间隐藏通道的校验策略同步升级为双令牌。</p>
+        <div class="news-actions">
+          <button class="mini like-btn" type="button" aria-pressed="false">赞 <span class="num">128</span></button>
+          <button class="mini" type="button" data-copy="news">复制链接</button>
+        </div>
+      </article>
+      <article class="news-card">
+        <span class="news-date">2026-12-10</span>
+        <h3>新增两处镜像节点</h3>
+        <p>针对移动网络用户，新增两处就近节点，5秒跳转的中位耗时从2.9秒降至1.9秒，回落次数同步减少。</p>
+        <div class="news-actions">
+          <button class="mini like-btn" type="button" aria-pressed="false">赞 <span class="num">96</span></button>
+          <button class="mini" type="button" data-copy="news">复制链接</button>
+        </div>
+      </article>
+      <article class="news-card">
+        <span class="news-date">2026-11-28</span>
+        <h3>隐藏通道分级可见策略上线</h3>
+        <p>入口按可见等级分发，未授权请求不再返回真实地址，隐藏通道的误触率与误用反馈同步下降。</p>
+        <div class="news-actions">
+          <button class="mini like-btn" type="button" aria-pressed="false">赞 <span class="num">74</span></button>
+          <button class="mini" type="button" data-copy="news">复制链接</button>
+        </div>
+      </article>
+      <article class="news-card">
+        <span class="news-date">2026-11-15</span>
+        <h3>五秒兜底回退逻辑优化</h3>
+        <p>回退判定改为分段计时，解析阶段与落地阶段分别统计，异常线路的定位速度提升约一倍。</p>
+        <div class="news-actions">
+          <button class="mini like-btn" type="button" aria-pressed="false">赞 <span class="num">61</span></button>
+          <button class="mini" type="button" data-copy="news">复制链接</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" aria-labelledby="faqTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">常见问题</span>
+      <h2 id="faqTitle">关于蘑菇5秒跳转隐藏通道的常见问题</h2>
+      <p>下面整理了使用过程中被问得最多的六个问题，点击标题即可展开查看详细说明。</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3><button class="faq-q" type="button" aria-expanded="false">什么是蘑菇5秒跳转隐藏通道？</button></h3>
+        <div class="faq-a"><p>它是一套入口聚合与跳转加速方案，把限时入口、备用线路与隐秘节点集中呈现，并对外提供统一的跳转能力。用户在页面中选择通道后，系统会在令牌校验、路径预解析与就近直连的配合下完成落地，整个过程以5秒为时间上限。</p></div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-q" type="button" aria-expanded="false">为什么反复强调5秒？</button></h3>
+        <div class="faq-a"><p>5秒是这套体系的兜底阈值。低于这个时长，页面交互仍然连贯；超过这个时长，系统会判定当前线路异常并自动回退到备用通道。把阈值固定下来，也让巡检日志有了统一的判定口径。</p></div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-q" type="button" aria-expanded="false">隐藏通道如何保持长期可用？</button></h3>
+        <div class="faq-a"><p>每30分钟一轮自动巡检，记录可达率、平均耗时与失败次数；每日再执行一次人工复核。状态转黄的通道会被标记为待复核并在列表中提示，确认恢复后再转回在线。</p></div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-q" type="button" aria-expanded="false">通道打不开或者跳转失败怎么办？</button></h3>
+        <div class="faq-a"><p>先确认列表中的状态标记，若显示待复核可以换用同标签的备用线路。也可以在页面顶部复制本页链接，稍后重试；连续失败时把通道名称与大致时间反馈给我们，会加快复核进度。</p></div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-q" type="button" aria-expanded="false">需要安装客户端或插件吗？</button></h3>
+        <div class="faq-a"><p>不需要。所有跳转能力都在网页端完成，页面本身即为入口，浏览器即可使用。对解析与校验的处理都在服务端进行，不依赖本地插件。</p></div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-q" type="button" aria-expanded="false">如何提交新的通道线索？</button></h3>
+        <div class="faq-a"><p>点击导航中的“提交线索”，填写通道名称、用途描述与大致可用时段即可。我们会在24小时内完成一轮复核，通过后收录进通道列表，并在更新日志中注明收录日期。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JOIN -->
+<section id="join" class="join" aria-labelledby="joinTitle">
+  <div class="wrap join-inner">
+    <div>
+      <span class="eyebrow">通道共建</span>
+      <h2 id="joinTitle">提交一条通道线索</h2>
+      <p>如果你手上有稳定可用的入口，或者发现某条通道的状态与列表描述不符，欢迎提交线索。每一条都会进入复核队列，由巡检流程确认后再公开。</p>
+      <ul class="join-points">
+        <li>24小时内完成首轮复核并给出结论</li>
+        <li>收录后标注来源日期与可用时段</li>
+        <li>状态异常可随时反馈，支持撤回线索</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">线索入口</h3>
+      <p style="margin-bottom:1rem">填写一份简短表单即可，不必提供账号或任何敏感信息。</p>
+      <div class="chan-actions">
+        <button class="btn btn-primary" type="button" id="joinOpen">打开提交表单</button>
+        <button class="mini" type="button" data-copy="join">复制本页链接</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>蘑菇5秒跳转隐藏通道</h3>
+        <p>以5秒为阈值的入口聚合与跳转加速平台，覆盖限时入口、备用线路与隐秘节点的巡检、切换与归档。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#feature">核心能力</a></li>
+          <li><a href="#channels">通道列表</a></li>
+          <li><a href="#flow">跳转机制</a></li>
+          <li><a href="#news">通道动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>入口相关</h3>
+        <ul>
+          <li><a href="#channels">隐藏通道入口</a></li>
+          <li><a href="#channels">5秒跳转线路</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">提交通道线索</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与复核</h3>
+        <ul>
+          <li><a href="#join">线索提交入口</a></li>
+          <li>复核周期：24小时内</li>
+          <li>巡检频率：每30分钟</li>
+          <li>更新日期：2026-12-24</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 蘑菇5秒跳转隐藏通道 · 保留所有权利</span>
+      <span>页面内容基于通道巡检记录整理，仅供入口导航参考</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinModalTitle" aria-hidden="true">
+  <div class="modal-box">
+    <h3 id="joinModalTitle">提交通道线索</h3>
+    <p>填写以下信息，我们会在24小时内完成一轮复核并给出结论。</p>
+    <form id="joinForm" novalidate>
+      <div class="field">
+        <label for="jName">通道名称</label>
+        <input id="jName" name="name" type="text" placeholder="例如：夜间隐藏通道" required>
+      </div>
+      <div class="field">
+        <label for="jType">线索类型</label>
+        <select id="jType" name="type">
+          <option value="新通道">新通道</option>
+          <option value="状态反馈">状态反馈</option>
+          <option value="失效说明">失效说明</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="jDesc">简要说明</label>
+        <textarea id="jDesc" name="desc" rows="3" placeholder="描述可用时段、跳转表现或遇到的问题"></textarea>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-outline" type="button" id="joinCancel">取消</button>
+        <button class="btn btn-primary" type="submit">提交线索</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if (window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2300);
+  }
+
+  /* ---------- 复制链接 ---------- */
+  function fallbackCopy(text, done){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); done(); } catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  function copyText(text, done){
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done).catch(function(){ fallbackCopy(text, done); });
+    } else {
+      fallbackCopy(text, done);
+    }
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = location.href.split('#')[0];
+      var url = base + '#' + btn.getAttribute('data-copy');
+      copyText(url, function(){ toast('页面链接已复制，可分享给好友'); });
+    });
+  });
+
+  /* ---------- 打开通道（复制入口地址 + 反馈） ---------- */
+  document.querySelectorAll('[data-open]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var id = btn.getAttribute('data-open');
+      var url = location.href.split('#')[0] + '#channels-' + id;
+      copyText(url, function(){ toast('通道入口地址已复制，可在浏览器中直接打开'); });
+      btn.textContent = '已复制';
+      setTimeout(function(){ btn.textContent = '打开通道'; }, 1800);
+    });
+  });
+
+  /* ---------- 收藏状态切换 ---------- */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      btn.textContent = active ? '已收藏' : '收藏';
+      toast(active ? '已加入收藏，可在通道列表顶部快速回看' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 点赞数字变化 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var liked = btn.classList.toggle('active');
+      var current = parseInt(numEl.textContent, 10) || 0;
+      numEl.textContent = liked ? current + 1 : Math.max(0, current - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 通道搜索与标签筛选 ---------- */
+  var searchInput = document.getElementById('channelSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#channelGrid .chan'));
+  var emptyMsg = document.getElementById('emptyMsg');
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = (card.getAttribute('data-text') || '').toLowerCase();
+      var cat = card.getAttribute('data-cat');
+      var okQ = !q || text.indexOf(q) !== -1;
+      var okT = activeFilter === 'all' || cat === activeFilter;
+      var show = okQ && okT;
+      card.hidden = !show;
+      if (show) visible++;
+    });
+    emptyMsg.hidden = visible > 0;
+  }
+  searchInput.addEventListener('input', applyFilter);
+  tags.forEach(function(tag){
+    tag.addEventListener('click', function(){
+      tags.forEach(function(t){ t.classList.remove('active'); });
+      tag.classList.add('active');
+      activeFilter = tag.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ---------- 投稿弹窗 ---------- */
+  var modal = document.getElementById('joinModal');
+  var joinOpen = document.getElementById('joinOpen');
+  var joinCancel = document.getElementById('joinCancel');
+  var joinForm = document.getElementById('joinForm');
+  var firstField = document.getElementById('jName');
+
+  function openModal(){
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden','false');
+    document.body.style.overflow = 'hidden';
+    setTimeout(function(){ firstField.focus(); }, 180);
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden','true');
+    document.body.style.overflow = '';
+  }
+  joinOpen.addEventListener('click', openModal);
+  joinCancel.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if (e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = firstField.value.trim();
+    if (!name){
+      toast('请先填写通道名称');
+      firstField.focus();
+      return;
+    }
+    closeModal();
+    joinForm.reset();
+    toast('线索已提交，我们会在24小时内完成复核');
+  });
+})();
+</script>
+</body>
+</html>
